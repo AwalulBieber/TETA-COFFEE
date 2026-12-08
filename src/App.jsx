@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Coffee, ShoppingBag, ArrowRight, Plus, Minus, Search, Clock3, Leaf, Sparkles, ChefHat, LayoutDashboard, ReceiptText, QrCode, Package, TrendingUp, Bell, CheckCircle2, CircleDot, Utensils, X, Menu, ChevronRight, ChartNoAxesCombined } from "lucide-react";
+import { Coffee, ShoppingBag, ArrowRight, Plus, Minus, Search, Clock3, Leaf, Sparkles, ChefHat, LayoutDashboard, ReceiptText, QrCode, Package, TrendingUp, Bell, CheckCircle2, CircleDot, Utensils, X, Menu, ChevronRight, BarChart3 } from "lucide-react";
 
 const CATEGORIES = ["Semua", "Signature", "Kopi", "Non-Kopi"];
 const PRODUCTS = [
